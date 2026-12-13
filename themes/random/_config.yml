@@ -1,0 +1,150 @@
+
+# html lang
+language: en
+
+# main menu navigation
+menu:
+  Home: index.html
+  Archives: archives
+  Categories: categories
+  Tags: tags
+  About: about
+  # Github: https://github.com/stiekel/hexo-theme-random
+
+social:
+  GitHub: https://github.com/SmallRedSister/SmallRedSister.github.io
+  CSDN: https://blog.csdn.net/L_201607
+  BiLiBiLi: https://space.bilibili.com/96203578/#/
+  Weibo: https://weibo.com/5604433427/profile?rightmod=1&wvr=6&mod=personinfo&is_all=1
+  JianShu: https://www.jianshu.com/u/c7034c016763
+  rss: http://chensd.com/feed
+
+# Google analytics
+google_analytics:
+# Baidu tongji
+baidu_analytics:
+# Disqus
+disqus_shortname:
+# Uyan
+uyan_id:
+# jiaThis id
+# if you want to change the style of jiaThis, please go to chage the following file:
+# theme/random/layouts/includes/jiathis.swig
+jiaThis_uid: 
+jiathisConfig:
+  data_track_clickback: true
+  summary: ""
+  showClose: true
+  shortUrl: false
+  hideMore: false
+
+# Miscelaneous
+favicon: /favicon.ico
+
+# stylesheets loaded in the <head>
+stylesheets:
+- /css/random.css
+- /css/vegas.min.css
+- /css/highlight-railscasts.css
+- /css/jquery.fancybox.css
+- /css/iconfont/iconfont.css
+- /css/jquery.fancybox-thumbs.css
+- /css/plyr.css
+- /css/donate.css
+
+# scripts loaded in the end of the body
+scripts:
+- /js/jquery-2.2.3.min.js
+- /js/vegas.min.js
+- /js/random.js
+- /js/highlight.pack.js
+- /js/jquery.mousewheel.pack.js
+- /js/jquery.fancybox.pack.js
+- /js/jquery.fancybox-thumbs.js
+- /js/plyr.js
+- /js/fireworks.js
+
+# ignore visitor statistics on special server, for example on you local computer or debugging server
+isIgnoreSpecialHostVisitor: true
+ignoreHostList:
+  - localhost
+  - 127.0.0.1
+
+# if you want to turn off the background images, pleaase set this value as true
+turnoffBackgroundImage: 
+  # home page
+  index: false
+  # arcihve / categories / tags
+  post_list: false
+  # post and page
+  post: true
+# when you turn off backgrounds, you can set a background color.
+backgroundColor: 363B40
+ 
+# 使用 source/images/`background` 中的本地背景图片
+backgroundImages:
+  - '/images/%60background%60/63-1Z62514231GA.jpg'
+  - '/images/%60background%60/69658730_p0.jpg'
+  - '/images/%60background%60/992bf1854056db8980f55aef3713099f.jpg'
+  - '/images/%60background%60/9d24c5c26a021624e7aeb3389faa5033.jpg'
+  - '/images/%60background%60/beijing.png'
+  - '/images/%60background%60/ic_banner_4.jpg'
+  - '/images/%60background%60/Konachan.com%20-%20352523%20sample.jpg'
+  - '/images/%60background%60/pcb.jpg'
+  - '/images/%60background%60/QQ%E5%9B%BE%E7%89%8720191002215730.jpg'
+  - '/images/%60background%60/QQ%E5%9B%BE%E7%89%8720210505110235.jpg'
+  - '/images/%60background%60/windows01.jpg'
+  - '/images/%60background%60/yande.re%20550285%20sample%20ass%20kousaka_kirino%20ore_no_imouto_ga_konnani_kawaii_wake_ga_nai%20tagme.jpg'
+
+vegasConfig:
+  # more about config http://vegas.jaysalvat.com/documentation/settings/
+  # animation: 'random'
+  # transition: 'swirlRight'
+  preload­Image: true
+  transition:
+    - slideLeft2
+    - slideRight2
+    # - zoomIn
+    # - swirLeft
+    # - swirRight
+    # - flash
+    - flash2
+  timer: true
+  delay: 3500
+  shuffle: true
+  count: 28
+
+unsplashConfig:
+  # more about config on https://unsplash.it/
+  # blur: true
+  gravity: 'north' # north, east, south, west, center
+  # greyscale: true
+
+# 头像设置
+# avatar: http://file.youqian.tech/2018/07/08/22c2079c40b373688005b4e9a44857ce.jpg
+avatar: /images/aoub.jpg
+
+# do not like fancybox, set this as false, this will turn it off
+fancybox: true
+
+# set the visibility of hide button in left bottom.
+hideButtonVisibility: true
+
+# 添加萌妹子效果
+live2d:
+  enable: true
+  scriptFrom: local
+  model:
+    use: live2d-widget-model-wanko
+  display:
+    position: right
+    width: 150
+    height: 300
+  mobile:
+    show: true
+
+# Fireworks  点击爆炸效果
+fireworks: true
+
+#是否开启打赏功能
+donate: true

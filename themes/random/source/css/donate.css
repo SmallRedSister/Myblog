@@ -1,0 +1,171 @@
+
+.donate_bar {
+
+    text-align: center;
+
+    margin-top: 5%
+
+}
+
+
+
+.donate_bar a.btn_donate { 
+
+	display: inline-block; 
+
+	width: 82px; 
+
+	height: 82px; 
+
+	margin-left: auto; 
+
+	margin-right: auto; 
+
+	background: #f0a52b;
+
+	border-radius: 50%;
+
+	box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+
+	text-decoration: none;
+
+	transition: background .2s, transform .2s;
+
+}
+
+.donate_bar a.btn_donate::before {
+
+	content: "赏";
+
+	display: flex;
+
+	align-items: center;
+
+	justify-content: center;
+
+	width: 100%;
+
+	height: 100%;
+
+	color: #fff;
+
+	font-size: 28px;
+
+	font-weight: bold;
+
+} 
+
+
+
+.donate_bar a.btn_donate:hover { 
+
+	background: #dc8b16;
+
+	transform: translateY(-2px);
+
+}
+
+
+
+.donate_bar .donate_txt { 
+
+	display: block; 
+
+	color: #9d9d9d; 
+
+	font: 14px/2 "Microsoft Yahei" 
+
+} 
+
+
+
+.donate_bar.hidden{ 
+
+	display: none 
+
+} 
+
+
+
+.post-donate{ 
+
+	margin-top: 75px; 
+
+	margin-bottom: 8px;
+
+}
+
+
+
+#donate_guide{ 
+
+	height: auto;
+
+	width: 100%; 
+
+	margin: 0 auto; 
+
+} 
+
+
+.donate-payment-list {
+
+	display: flex;
+
+	flex-wrap: wrap;
+
+	align-items: flex-start;
+
+	justify-content: center;
+
+	gap: 24px;
+
+}
+
+.donate-payment-item {
+
+	flex: 0 1 220px;
+
+	margin: 0;
+
+	text-align: center;
+
+}
+
+#donate_guide .donate-gif-item {
+
+	flex: 0 1 640px;
+
+	max-width: 100%;
+
+}
+
+.donate-payment-item img {
+
+	display: block;
+
+	width: 100%;
+
+	max-height: 320px;
+
+	margin: 0 auto;
+
+	object-fit: contain;
+
+}
+
+.donate-payment-item figcaption {
+
+	margin-top: 8px;
+
+	color: #9d9d9d;
+
+	font: 14px/1.6 "Microsoft Yahei";
+
+}
+
+.about-donate {
+
+	margin: 16px 0 32px;
+
+}

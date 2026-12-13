@@ -30,7 +30,9 @@ E-mail：L2279833535@163.com
 
 ![联系方式](https://upload-images.jianshu.io/upload_images/2218039-abac2b9f0b87ef1d.png)
 
-![](http://file.youqian.tech/2021/07/04/a997673140b3400480b14a57ea7be4fb.png)
+## 支持打赏
 
+如果本站内容对你有所帮助，欢迎通过以下方式支持本站维护。感谢你的支持！
 
+<div class="donate-payment-list about-donate"><figure class="donate-payment-item"><img src="/images/pay/ic_ali_pay.jpg" alt="支付宝收款码" loading="lazy"><figcaption>支付宝</figcaption></figure><figure class="donate-payment-item"><img src="/images/pay/ic_we_chat.jpg" alt="微信收款码" loading="lazy"><figcaption>微信支付</figcaption></figure></div>
 
