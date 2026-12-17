@@ -1,6 +1,6 @@
 <div class="post-title-item">
   {% set postTitle = postItem.title || trim(strip_html(postItem.content))  %}
-  <a href="{{ config.root }}{{ postItem.path }}">
+  <a href="{{ url_for(postItem.path) }}">
   {% if postTitle.length < 80 %}
     {{ postTitle }}
   {% else %}
