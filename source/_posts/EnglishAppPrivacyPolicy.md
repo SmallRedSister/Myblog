@@ -1,8 +1,9 @@
-title: EnglishAppPrivacyPolicy
+---
+title: 世说英语隐私政策
 date: 2020-07-04 16:54:05
+permalink: 2021/04/07/EnglishAppPrivacyPolicy/
 tags:
-
-### 世说英语隐私政策
+---
 
 更新日期：2026 年 12 月 10 日　|　生效日期：2026 年 12 月 10 日
 
